@@ -89,3 +89,9 @@ array - used for storing num data, uniform type
 
 """
 
+class nathan:
+    def __init__(self, name, age, hello):
+        self.name = name
+        self.age = age
+        self.hello = hello
+    def fielder(self):
